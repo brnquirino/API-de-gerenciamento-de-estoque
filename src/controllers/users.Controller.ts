@@ -2,7 +2,6 @@ import { FastifyRequest, FastifyReply } from "fastify";
 import { createUserService } from "../services/users.service"
 
 
-
 export async function createUser(request: FastifyRequest, reply: FastifyReply){
     
     const {name, email, password} = request.body as {name: string, email: string, password: string};
